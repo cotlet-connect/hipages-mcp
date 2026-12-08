@@ -156,7 +156,7 @@ As an API endpoint: Yes. Save the quote list as an endpoint in Cotlet and call i
 
 #### Can ChatGPT or Claude send review requests in hipages for me?
 
-Partly. The hipages app lets you request reviews across hipages and Google from one dashboard. With Cotlet, your agent lists jobs finished this week and drafts a review request for each customer. Nothing is sent until you say yes.
+Yes. The hipages app lets you request reviews across hipages and Google from one dashboard. With Cotlet, an automation checks every day in the cloud for finished jobs, sends each customer a review request and skips the ones already asked. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List hipages jobs finished this week and draft a review request for each customer. Send nothing yet."
 
@@ -166,7 +166,7 @@ As an API endpoint: Yes. Save the finished-jobs list as an endpoint in Cotlet an
 
 #### Can ChatGPT or Claude check that my hipages invoices are in Xero?
 
-Partly. hipages syncs invoices and customer details with Xero on its own. With Cotlet, your agent compares this month's hipages invoices with the ones in Xero, both signed in in your Cloud Browser, and lists the missing ones. Nothing changes in Xero until you say yes.
+Yes. hipages syncs invoices and customer details with Xero on its own. With Cotlet, an automation compares this month's hipages invoices with Xero every day in the cloud, both signed in in your Cloud Browser, and adds the missing ones. Nothing changes in Xero until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Check that every hipages invoice from this month is in Xero and list the ones that are missing."
 
